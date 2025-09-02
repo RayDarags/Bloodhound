@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bloodhound Search</title>
+  <style>
+    :root { --gap: 10px; }
+    body { font-family: system-ui,-apple-system,Segoe UI,Roboto,sans-serif; margin:16px; }
+    h1 { font-size:20px; margin:0 0 12px; }
+    .bar { display:flex; gap:var(--gap); flex-wrap:wrap; align-items:center; }
+    input[type=text]{ flex:1 1 320px; padding:10px; font-size:16px; border:1px solid #ccc; border-radius:8px; }
+    button{ padding:10px 14px; font-size:16px; border-radius:8px; border:1px solid #888; cursor:pointer; }
+    #status{ margin-top:10px; color:#666; min-height:1.2em; }
+    #results{ margin-top:16px; display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:12px; }
+    .card{ display:flex; gap:12px; border:1px solid #ddd; border-radius:12px; padding:10px; align-items:flex-start; background:#fff; }
+    .poster{ width:84px; height:126px; object-fit:cover; border-radius:6px; background:#eee; }
+    .title{ font-weight:600; margin:0 0 6px; font-size:16px; }
+    .muted{ color:#777; font-size:13px; }
+    @media (prefers-color-scheme: dark){
+      body{ background:#121212; color:#e5e5e5; }
+      input[type=text]{ background:#1e1e1e; color:#eee; border-color:#444; }
+      button{ background:#1e1e1e; color:#eee; border-color:#555; }
+      .card{ background:#1a1a1a; border-color:#2a2a2a; }
+      .muted{ color:#aaa; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Bloodhound Search</h1>
+
+  <div class="bar">
+    <input id="term" type="text" placeholder="Big Buck Bunny" autofocus />
+    <button id="go">Search</button>
+  </div>
+
+  <div id="status"></div>
+  <div id="results"></div>
+
+  <!-- IMPORTANT: this is served by your controller at /Bloodhound/ui.js (auth-required) -->
+  <script src="/Bloodhound/ui.js"></script>
+</body>
+</html>

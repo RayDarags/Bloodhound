@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Bloodhound UI</title>
+  <style>
+    /* light styling so cards look reasonable in both themes */
+    .bh-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:12px; margin-top:12px; }
+    .bh-card { display:flex; gap:12px; border:1px solid var(--theme-accent-light,#333); border-radius:10px; padding:10px; align-items:flex-start; }
+    .bh-poster { width:84px; height:126px; object-fit:cover; border-radius:6px; background:#222; }
+    .bh-title { font-weight:600; margin:0 0 4px; }
+    .bh-muted { opacity:.7; font-size:13px; }
+    .bh-opts { margin-top:8px; display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+    .bh-chip { font-size:12px; padding:2px 8px; border-radius:999px; background:#2e7d32; color:#fff; }
+    .bh-chip.bad { background:#c62828; }
+    .row { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+    .grow { flex:1 1 320px; }
+  </style>
+</head>
+<body>
+
+<div id="bloodhoundUiPage"
+     data-role="page"
+     class="page type-interior pluginConfigurationPage"
+     data-require="emby-button,emby-input,emby-select,emby-checkbox">
+
+  <div class="content-primary">
+    <div class="verticalSection">
+      <h2 class="sectionTitle">Bloodhound — Search &amp; Add via Radarr</h2>
+
+      <div class="row">
+        <input is="emby-input" id="bh-term" class="grow" placeholder="Search (e.g., Big Buck Bunny)" autofocus />
+        <button is="emby-button" id="bh-search" class="raised">Search</button>
+        <button is="emby-button" id="bh-clear" class="raised">Clear</button>
+      </div>
+
+      <div class="row" style="margin-top:8px">
+        <label class="inputLabel">Quality profile</label>
+        <select is="emby-select" id="bh-prof" style="min-width:220px"></select>
+
+        <label class="inputLabel" style="margin-left:16px">Root folder</label>
+        <select is="emby-select" id="bh-root" style="min-width:260px"></select>
+
+        <label class="checkboxLabel" style="margin-left:16px">
+          <input type="checkbox" id="bh-searchnow" /> Start search now
+        </label>
+      </div>
+
+      <div id="bh-status" class="fieldDescription" style="margin:10px 0 4px; min-height:1.2em;"></div>
+
+      <div id="bh-results" class="bh-grid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- IMPORTANT: name must match PluginPageInfo: "bloodhound-ui.js" -->
+<script src="bloodhound-ui.js"></script>
+</body>
+</html>

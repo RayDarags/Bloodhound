@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Bloodhound Search</title></head>
+<body>
+  <div id="bloodhoundSearchPage"
+       data-role="page"
+       class="page type-interior pluginConfigurationPage"
+       data-require="emby-button,emby-input">
+
+    <div class="content-primary">
+      <div class="verticalSection">
+        <h2 class="sectionTitle">Search with Bloodhound</h2>
+
+        <div class="inputContainer">
+          <label class="inputLabel">Title</label>
+          <input is="emby-input" id="bh-term" placeholder="Big Buck Bunny">
+        </div>
+
+        <button is="emby-button" id="bh-go" class="raised button-submit">Search</button>
+        <div id="bh-msg" style="margin-top:10px;color:#888;"></div>
+
+        <div id="bh-results" style="margin-top:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="bloodhound-search.js"></script>
+</body>
+</html>

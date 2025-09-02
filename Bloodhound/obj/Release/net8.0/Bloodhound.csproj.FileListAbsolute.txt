@@ -1,0 +1,12 @@
+C:\Projetc_Search\Bloodhound\obj\Release\net8.0\Bloodhound.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetc_Search\Bloodhound\obj\Release\net8.0\Bloodhound.AssemblyInfoInputs.cache
+C:\Projetc_Search\Bloodhound\obj\Release\net8.0\Bloodhound.AssemblyInfo.cs
+C:\Projetc_Search\Bloodhound\obj\Release\net8.0\Bloodhound.csproj.CoreCompileInputs.cache
+C:\Projetc_Search\Bloodhound\obj\Release\net8.0\Bloodhound.csproj.AssemblyReference.cache
+C:\Projetc_Search\Bloodhound\bin\Release\net8.0\Bloodhound.deps.json
+C:\Projetc_Search\Bloodhound\bin\Release\net8.0\Bloodhound.dll
+C:\Projetc_Search\Bloodhound\bin\Release\net8.0\Bloodhound.pdb
+C:\Projetc_Search\Bloodhound\obj\Release\net8.0\Bloodhound.dll
+C:\Projetc_Search\Bloodhound\obj\Release\net8.0\refint\Bloodhound.dll
+C:\Projetc_Search\Bloodhound\obj\Release\net8.0\Bloodhound.pdb
+C:\Projetc_Search\Bloodhound\obj\Release\net8.0\ref\Bloodhound.dll
